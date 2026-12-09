@@ -294,3 +294,19 @@ Thanks to everyone who has contributed to Talorys:
 ## License
 
 [MIT](LICENSE)
+
+
+## Deployment Checklist
+
+Before shipping to production, verify:
+
+- [ ] All CI tests green (unit + integration + contract)
+- [ ] DB migration tested against staging data volume
+- [ ] Feature flag toggled OFF by default
+- [ ] Rollback plan written and reviewed
+- [ ] Metrics dashboard has panels for new endpoints
+- [ ] Alert rules updated for new error types
+- [ ] Release notes drafted in Changelog
+- [ ] Documentation updated (README, API spec)
+
+Runbook: [RUNBOOK.md](RUNBOOK.md)
